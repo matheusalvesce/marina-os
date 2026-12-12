@@ -1,8 +1,8 @@
 // ✏️ Textos, datas e horários do celular. Edite à vontade.
-export const profile = { name:"EBS", age:27, bio:"Procurando alguém que atenda ligações de 3 horas 📞", dist:"a 11.000 km de você", city:"Tel Aviv, Israel", job:"Especialista em ligações longas" };
+export const profile = { name:"EBS", age:27, bio:"Procurando alguém que atenda ligações de 3 horas 📞", dist:"a 11.000 km de você", city:"Inglaterra", job:"Traidor profissional" };
 export const notifs = [
-  {app:"Mensagens", title:"Menino do Nomads", text:"se tu não responder eu vou te bater", time:"agora"},
-  {app:"Mensagens", title:"Dairma", text:"(você) dairma vamos desistir de ir hoje?...", time:"15:24"}
+  {app:"Mensagens", title:"Mentira de hoje", text:"Conte a mentira do Harry Potter no MST pra mais alguém! Vai ser divertido.", time:"agora"},
+  {app:"Mensagens", title:"Gui do Tinder", text:"Circuncidado? O que é isso?", time:"15:24"}
 ];
 export const calls = [
   {d:"Ontem",date:"11/12",h:"18:10",dur:"2 h 41 min",type:"Recebida"},
@@ -63,11 +63,11 @@ export const searches = [
 export const results = {
  "Shopping Parangaba":["Shopping Parangaba – Horários e lojas","Shopping Parangaba – Cinema e alimentação","Como chegar ao Shopping Parangaba de ônibus"],
  "Como conquistar um homem circuncidado":["10 passos para conquistar quem você quer","Por que ele não responde? Entenda","Fórum: alguém já passou por isso?"],
- "Daniel Radcliffe assentamento MST":["Nenhum resultado exato encontrado","Você quis dizer: Daniel Radcliffe filmes?","Assentamentos do MST no Ceará"],
+ "Daniel Radcliffe assentamento MST":["Nenhum resultado exato encontrado","Você está mentindo?","Assentamentos do MST no Ceará"],
  "Vagas de emprego":["Vagas em Fortaleza – hoje","Vagas para professor – Fortaleza","Como montar um bom currículo"],
  "braidsbyiara":["braidsbyiara (@braidsbyiara) • Instagram","Tranças e penteados – agende seu horário","Valores e portfólio"]
 };
 export const bank = { balance:"R$ 0,00", tx:[
  {title:"Passagem de ônibus Marina",amt:"- R$ 4,50",when:"Ontem · 07:12"},
  {title:"Passagem da bagagem da Marina",amt:"- R$ 4,50",when:"Ontem · 07:12"}]};
-export const tinderMsgs = ["Isso não é um match!","Você realmente achou que seria tão fácil?","Match indisponível.","O universo está tentando te dizer alguma coisa.","Tente de novo. Spoiler: é o mesmo perfil."];
+export const tinderMsgs = ["Isso não é um match!","DESISTE","Match indisponível (com ele).","O universo está tentando te dizer alguma coisa.","Por favor não tente de novo."];
