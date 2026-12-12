@@ -2,7 +2,7 @@
 // Vazio ("") = aparece um espaço reservado elegante.
 export const personalization = {
   unlockCode: "ebs",
-  wallpaper: "",
+  wallpaper: "https://i.imgur.com/kyAJ4Vm.jpeg",
   gallery: ["", "", "", "", "", ""],
   contacts: {
     ebs: "",
