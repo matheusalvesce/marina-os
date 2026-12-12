@@ -39,7 +39,7 @@ function Trips(){
 function Search(){
   const [q,setQ]=useState(null)
   if(q)return <div className="page"><div className="nav"><Back onClick={()=>setQ(null)} label=""/><div className="sbar">{q}</div></div>
-    {(results[q]||[]).map((r,i)=><div className="res" key={i}><small>https://www.exemplo.com</small><a>{r}</a><p>Resultado simulado. Nada aqui é real.</p></div>)}</div>
+    {(results[q]||[]).map((r,i)=><div className="res" key={i}><small>https://www.exemplo.com</small><a>{r}</a><p>Acessou recentemente</p></div>)}</div>
   return <div className="page"><div className="glogo"><span style={{color:"#4285f4"}}>G</span><span style={{color:"#ea4335"}}>o</span><span style={{color:"#fbbc05"}}>o</span><span style={{color:"#4285f4"}}>g</span><span style={{color:"#34a853"}}>l</span><span style={{color:"#ea4335"}}>e</span></div>
   <div className="sbar mid">Pesquisar</div><p className="sec">Pesquisas recentes</p>
   {searches.map(s=><div className="row" key={s.q} onClick={()=>setQ(s.q)}><span className="ic">🕘</span><div className="grow"><b>{s.q}</b><small>{s.when}</small></div></div>)}</div>}
@@ -87,7 +87,7 @@ function Lock({onOpen}){
    <div className="nots">{notifs.map((n,i)=><div className="not" key={i}><small>{n.app.toUpperCase()} · {n.time}</small><b>{n.title}</b><span>{n.text}</span></div>)}</div>
    {!ask?<button className="swipe" onClick={()=>setAsk(true)}>Toque para desbloquear</button>
    :<form className={"pass "+(bad?"shake":"")} onSubmit={submit}><small>Digite a senha</small>
-     <input autoFocus type="password" value={v} onChange={e=>setV(e.target.value)} placeholder="••••"/><small className="hint">(senha de brincadeira)</small></form>}</div>}
+     <input autoFocus type="password" value={v} onChange={e=>setV(e.target.value)} placeholder="••••"/><small className="hint">(qual será?)</small></form>}</div>}
 
 export default function App(){
   const [locked,setLocked]=useState(true),[open,setOpen]=useState(null),[t,setT]=useState(new Date())
